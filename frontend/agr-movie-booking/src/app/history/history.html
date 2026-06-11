@@ -1,0 +1,104 @@
+<div class="history-container">
+
+  <div class="overlay">
+
+    <div class="history-card">
+
+      <div class="header-section">
+
+        <h1>🎬 Booking History(click refresh to view history)</h1>
+        
+
+        <div class="button-group">
+
+          <button
+            class="dashboard-btn"
+            (click)="goToDashboard()">
+
+            Dashboard
+
+          </button>
+
+          <button
+            class="refresh-btn"
+            (click)="loadHistory()">
+
+            Refresh History
+
+          </button>
+
+        </div>
+
+      </div>
+
+      <div class="record-box">
+
+        Total Records:
+        {{ bookings.length }}
+
+      </div>
+
+      <div class="table-container">
+
+        <table *ngIf="bookings.length > 0">
+
+          <thead>
+
+            <tr>
+
+              <th>Movie</th>
+              <th>Theatre</th>
+              <th>Show Date</th>
+              <th>Tickets</th>
+              <th>Seats</th>
+              <th>Amount (₹)</th>
+
+            </tr>
+
+          </thead>
+
+          <tbody>
+
+            <tr *ngFor="let booking of bookings">
+
+              <td>{{ booking.movie }}</td>
+
+              <td>{{ booking.theatre }}</td>
+
+              <td>
+                {{ booking.show_date | date:'dd-MM-yyyy' }}
+              </td>
+
+              <td>{{ booking.tickets }}</td>
+
+              <td>
+                <strong>{{ booking.seat }}</strong>
+              </td>
+
+              <td>
+                <strong style="color:#2e7d32">
+                  ₹{{ booking.amount }}
+                </strong>
+              </td>
+
+            </tr>
+
+          </tbody>
+
+        </table>
+
+        <div
+          class="empty-message"
+          *ngIf="bookings.length === 0">
+
+          No booking history available.
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

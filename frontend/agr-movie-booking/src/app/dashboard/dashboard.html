@@ -1,0 +1,119 @@
+<div class="dashboard-container">
+
+<div
+  class="hero-section"
+  style="
+    min-height:500px;
+    background-image:url('/images/booking-bg.jpeg');
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    display:flex;
+    align-items:center;
+  "
+>
+
+  <div
+    class="hero-overlay"
+    style="
+      width:100%;
+      height:100%;
+      background:rgba(0,0,0,0.55);
+      padding:60px;
+    "
+  >
+
+    <h1>🎬 AGR Movie Bookings</h1>
+
+    <p>
+      Book Your Favourite Movies Anytime, Anywhere
+    </p>
+
+    <button
+      class="hero-btn"
+      routerLink="/booking">
+
+      Book Now
+
+    </button>
+
+  </div>
+
+</div>
+
+  <div class="movies-section">
+
+    <h2>🔥 Trending Movies</h2>
+
+    <div class="movie-grid">
+
+      <div class="movie-card">
+        <img src="images/movie1.jpeg">
+        <h3>Leo</h3>
+      </div>
+
+      <div class="movie-card">
+        <img src="images/movie2.jpeg">
+        <h3>Coolie</h3>
+      </div>
+
+      <div class="movie-card">
+        <img src="images/movie3.jpeg">
+        <h3>Jailer</h3>
+      </div>
+
+      <div class="movie-card">
+        <img src="images/movie4.jpeg">
+        <h3>Vikram</h3>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="movies-section">
+
+    <h2>🎥 Coming Soon</h2>
+
+    <div class="movie-grid">
+
+      <div class="movie-card">
+        <img src="images/coming1.jpeg">
+      </div>
+
+      <div class="movie-card">
+        <img src="images/coming2.jpeg">
+      </div>
+
+      <div class="movie-card">
+        <img src="images/coming3.jpeg">
+      </div>
+
+      <div class="movie-card">
+        <img src="images/coming4.jpeg">
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="action-buttons">
+
+    <button routerLink="/booking">
+      🎟 Book Tickets
+    </button>
+
+    <button routerLink="/history">
+      📜 Booking History
+    </button>
+
+    <button (click)="logout()">
+      🚪 Logout
+    </button>
+
+  </div>
+
+</div>
+<footer class="footer">
+  <p>© 2026 AGR Movie Bookings | Built with Angular & Spring Boot</p>
+</footer>

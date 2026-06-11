@@ -1,0 +1,28 @@
+<div class="register-container">
+  <div class="register-card">
+
+    <h1>AGR Movie Bookings</h1>
+    <h2>Create Account</h2>
+
+    <input
+      type="text"
+      placeholder="Username (example: gokul123@agrbookings)"
+      [(ngModel)]="username"
+    >
+
+    <input
+      type="password"
+      placeholder="Password (4-5 digits)"
+      [(ngModel)]="password"
+    >
+
+    <button (click)="register()">
+      Create Account
+    </button>
+
+    <button routerLink="/">
+      Back To Login
+    </button>
+
+  </div>
+</div>

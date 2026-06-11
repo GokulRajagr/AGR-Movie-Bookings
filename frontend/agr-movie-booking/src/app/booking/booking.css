@@ -1,0 +1,170 @@
+.booking-container{
+  min-height:100vh;
+  background-image:url('/images/booking-bg.jpeg');
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+}
+
+.overlay{
+  min-height:100vh;
+  background:rgba(0,0,0,0.70);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:30px;
+}
+
+.booking-card{
+  width:100%;
+  max-width:700px;
+  background:rgba(255,255,255,0.12);
+  backdrop-filter:blur(10px);
+  border-radius:20px;
+  padding:35px;
+  box-shadow:0 0 25px rgba(0,0,0,0.5);
+  color:white;
+}
+
+.booking-card h1{
+  text-align:center;
+  color:#ffd700;
+  margin-bottom:25px;
+  font-size:38px;
+}
+
+label{
+  display:block;
+  margin-top:15px;
+  margin-bottom:8px;
+  font-weight:bold;
+}
+
+input,
+select{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:8px;
+  font-size:15px;
+  box-sizing:border-box;
+}
+
+/* PRICE CARD */
+
+.price-card{
+  margin-top:20px;
+  background:rgba(255,255,255,0.15);
+  border-radius:12px;
+  padding:15px;
+  text-align:center;
+  border:1px solid rgba(255,255,255,0.2);
+}
+
+.price-card p{
+  margin:8px 0;
+  font-size:18px;
+}
+
+.total-price{
+  color:#ffd700;
+  font-size:24px !important;
+  font-weight:bold;
+}
+
+/* SEATS */
+
+.seat-title{
+  text-align:center;
+  color:#ffd700;
+  margin-top:25px;
+}
+
+.seat-container{
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  gap:10px;
+  margin-top:15px;
+}
+
+.seat{
+  background:#ffffff;
+  color:black;
+  border:none;
+  border-radius:8px;
+  padding:12px;
+  cursor:pointer;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+.seat:hover{
+  background:#ffd700;
+  transform:scale(1.05);
+}
+
+.selected{
+  background:#4caf50 !important;
+  color:white !important;
+}
+
+.booked{
+  background:#d32f2f !important;
+  color:white !important;
+  cursor:not-allowed;
+  opacity:0.9;
+}
+
+.booked:hover{
+  background:#d32f2f !important;
+  transform:none;
+}
+
+.selected-seat{
+  margin-top:15px;
+  text-align:center;
+  font-size:18px;
+  color:#ffd700;
+}
+
+/* BUTTONS */
+
+button{
+  width:100%;
+  padding:14px;
+  margin-top:15px;
+  border:none;
+  border-radius:8px;
+  color:white;
+  font-size:16px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.book-btn{
+  background:#e50914;
+}
+
+.book-btn:hover{
+  background:#ff1f2d;
+  transform:scale(1.03);
+}
+
+.history-btn{
+  background:#ff9800;
+}
+
+.history-btn:hover{
+  background:#ffb300;
+  transform:scale(1.03);
+}
+
+.dashboard-btn{
+  background:#2196f3;
+}
+
+.dashboard-btn:hover{
+  background:#42a5f5;
+  transform:scale(1.03);
+}

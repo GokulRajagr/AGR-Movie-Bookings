@@ -1,0 +1,30 @@
+<div class="login-container">
+
+  <div class="login-card">
+
+    <h1>🎬 AGR Movie Bookings</h1>
+
+    <h3>Login</h3>
+
+    <input
+      type="text"
+      placeholder="Username"
+      [(ngModel)]="username">
+
+    <input
+      type="password"
+      placeholder="Password"
+      [(ngModel)]="password">
+
+    <button (click)="login()">
+      Login
+    </button>
+
+    <button class="register-btn"
+      (click)="register()">
+      Create Account
+    </button>
+
+  </div>
+
+</div>

@@ -1,0 +1,143 @@
+<div class="booking-container">
+
+  <div class="overlay">
+
+    <div class="booking-card">
+
+      <h1>🎬 Book Movie Ticket</h1>
+
+      <form (ngSubmit)="bookTicket()">
+
+        <label>Movie</label>
+
+        <select
+          [(ngModel)]="movie"
+          (change)="loadBookedSeats()"
+          name="movie"
+          required>
+
+          <option value="">Select Movie</option>
+          <option value="Coolie">Coolie</option>
+          <option value="Leo">Leo</option>
+          <option value="Vikram">Vikram</option>
+          <option value="Jailer">Jailer</option>
+
+        </select>
+
+        <label>Theatre</label>
+
+        <select
+          [(ngModel)]="theatre"
+          (change)="loadBookedSeats()"
+          name="theatre"
+          required>
+
+          <option value="">Select Theatre</option>
+          <option value="AGS">AGS</option>
+          <option value="PVR">PVR</option>
+          <option value="INOX">INOX</option>
+          <option value="Rohini">Rohini</option>
+
+        </select>
+
+        <label>Date</label>
+
+        <input
+          type="date"
+          [(ngModel)]="date"
+          (change)="loadBookedSeats()"
+          name="date"
+          required>
+
+        <label>Tickets</label>
+
+        <input
+          type="number"
+          [(ngModel)]="tickets"
+          name="tickets"
+          min="1"
+          required>
+
+        <div class="price-card">
+
+          <p>
+            Price Per Ticket:
+            <strong>₹{{ pricePerTicket }}</strong>
+          </p>
+
+          <p>
+            Tickets:
+            <strong>{{ tickets }}</strong>
+          </p>
+
+          <p class="total-price">
+            Total Amount:
+            <strong>₹{{ totalAmount }}</strong>
+          </p>
+
+        </div>
+
+        <h3 class="seat-title">🎟 Select Seat(s)</h3>
+
+        <div class="seat-container">
+
+          <button
+            type="button"
+            *ngFor="let seat of seats"
+            class="seat"
+            [class.selected]="isSelected(seat)"
+            [class.booked]="isBooked(seat)"
+            [disabled]="isBooked(seat)"
+            (click)="selectSeat(seat)">
+
+            {{ seat }}
+
+          </button>
+
+        </div>
+
+        <div
+          class="selected-seat"
+          *ngIf="selectedSeats.length > 0">
+
+          Selected Seat(s):
+
+          <strong>
+            {{ selectedSeats.join(', ') }}
+          </strong>
+
+        </div>
+
+        <button
+          type="submit"
+          class="book-btn">
+
+          Book Ticket
+
+        </button>
+
+        <button
+          type="button"
+          class="history-btn"
+          routerLink="/history">
+
+          View Booking History
+
+        </button>
+
+        <button
+          type="button"
+          class="dashboard-btn"
+          routerLink="/dashboard">
+
+          Back To Dashboard
+
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</div>
